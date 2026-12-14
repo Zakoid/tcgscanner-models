@@ -1,0 +1,19 @@
+# TCGScanner — modèles
+
+Fichiers téléchargés par TCGScanner au premier lancement. Ils sont publiés dans les [releases](../../releases) de ce dépôt, avec leur empreinte SHA-256. Le code de l'application est dans un dépôt séparé.
+
+## Release `v1`
+
+| Fichier | Rôle | SHA-256 | Licence |
+| --- | --- | --- | --- |
+| `dinov2.onnx` | Vecteurs visuels (DINOv2, Meta) | `87c29ffe2530f7178896569f1f16c1c43037c78bda553ba8eb64d17b38b3ce29` | Apache-2.0 |
+| `best.onnx` | Détection des cartes et des quatre coins, entraîné à partir de YOLOv8n-Pose (Ultralytics) | `14d3f8f181e7358a86997039b6535f380c58b941a686dab8a4b5196c8c97dba0` | AGPL-3.0 |
+| `onnxruntime.dll` | ONNX Runtime 1.24 avec DirectML (Microsoft) | `3345de4dc2bb7a71ed615e711db3bb47b532b1e1e3ca9b3aae4eb6e02e286dd2` | MIT |
+| `onnxruntime_providers_shared.dll` | ONNX Runtime (Microsoft) | `0c97b41d3c76f5ccc00c79d7afc4a2bd654544f78ce8bc1d6739ff71059e5843` | MIT |
+| `DirectML.dll` | DirectML (Microsoft) | `9f7d19ab3bec5488bbcd572942c202c8ad2cd23d4f6ecf00000a2200e574b6c9` | Licence de redistribution DirectML |
+
+Les modèles OCR PP-OCRv5 (Apache-2.0) sont téléchargés depuis la distribution RapidOCR sur ModelScope et ne sont pas republiés ici.
+
+## Licence de `best.onnx`
+
+`best.onnx` est dérivé des poids YOLOv8n-Pose d'Ultralytics, distribués sous [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html). Il est redistribué sous la même licence. Les autres fichiers gardent la licence de leur éditeur.
