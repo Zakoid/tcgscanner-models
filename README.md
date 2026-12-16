@@ -2,6 +2,14 @@
 
 Fichiers téléchargés par TCGScanner au premier lancement. Ils sont publiés dans les [releases](../../releases) de ce dépôt, avec leur empreinte SHA-256. Le code de l'application est dans un dépôt séparé.
 
+## Release `v2`
+
+| Fichier | Rôle | SHA-256 | Licence |
+| --- | --- | --- | --- |
+| `dinov2.onnx` | Vecteurs visuels `r1` : DINOv2 Base (Meta) affiné pour l'identification des cartes sur photo (ArcFace, augmentations synthétiques), 768 valeurs, entrée 224 × 308, poids fp16 | `696ce7b8845d846f40cde462e87857b3dda6d9fed5ad91b7cbf7dc890eda1bf2` | Apache-2.0 |
+
+Les autres fichiers restent ceux de `v1`. Les vecteurs de `r1` ne sont pas comparables à ceux du DINOv2 d'origine : un catalogue calculé avec l'un est refusé par l'autre.
+
 ## Release `v1`
 
 | Fichier | Rôle | SHA-256 | Licence |
