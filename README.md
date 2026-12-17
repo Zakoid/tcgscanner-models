@@ -2,6 +2,14 @@
 
 Fichiers téléchargés par TCGScanner au premier lancement. Ils sont publiés dans les [releases](../../releases) de ce dépôt, avec leur empreinte SHA-256. Le code de l'application est dans un dépôt séparé.
 
+## Release `v3`
+
+| Fichier | Rôle | SHA-256 | Licence |
+| --- | --- | --- | --- |
+| `dinov2.onnx` | Vecteurs visuels `r2` : DINOv2 Base (Meta) affiné pour l'identification des cartes sur photo, quatre jeux (Pokémon, Magic, Yu-Gi-Oh!, One Piece), une classe par illustration (ArcFace), 768 valeurs, entrée 224 × 308, poids fp16, 175 760 359 octets | `e61f42347b42e12971ca894f1ac3476b64ff8dcf3a113de80e748833caf721b8` | Apache-2.0 |
+
+Les autres fichiers restent ceux de `v1`. Les vecteurs de `r2` ne sont comparables ni à ceux de `r1` ni à ceux du DINOv2 d'origine : un catalogue calculé avec un autre modèle est refusé et recalculé.
+
 ## Release `v2`
 
 | Fichier | Rôle | SHA-256 | Licence |
