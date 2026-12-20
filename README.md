@@ -2,6 +2,14 @@
 
 Fichiers téléchargés par TCGScanner au premier lancement. Ils sont publiés dans les [releases](../../releases) de ce dépôt, avec leur empreinte SHA-256. Le code de l'application est dans un dépôt séparé.
 
+## Release `v4`
+
+| Fichier | Rôle | SHA-256 | Licence |
+| --- | --- | --- | --- |
+| `best.onnx` | Détection des cartes et des quatre coins, YOLOv8n-Pose (Ultralytics) réentraîné en 640 × 640 sur un jeu synthétique multi-cartes (photos, classeurs, gros plans vidéo), sortie `[1, 17, 8400]`, 12 666 529 octets | `ed35fabfc73c6342b3092f5bf31564bb976d9eadd0f0fdc5d5fa203dfe9e7634` | AGPL-3.0 |
+
+Les autres fichiers restent ceux de `v3` (`dinov2.onnx`) et de `v1`.
+
 ## Release `v3`
 
 | Fichier | Rôle | SHA-256 | Licence |
